@@ -9,5 +9,9 @@
     "index.js",
     "index.d.ts"
   ],
-  "repository": "git@github.com:ascorbic/tiny-spin.git"
+  "repository": "git@github.com:ascorbic/tiny-spin.git",
+  "homepage": "https://github.com/ascorbic/tiny-spin#readme",
+  "bugs": {
+    "url": "https://github.com/ascorbic/tiny-spin/issues"
+  }
 }
